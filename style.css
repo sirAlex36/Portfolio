@@ -1,0 +1,123 @@
+.container{
+  width: 100%;
+  margin: auto;
+  max-width: 1200px;
+  padding: 15px;
+  line-height: 0.5;
+  display: inline-flex;
+}
+.profile_picture{
+  max-height: 300px;
+  max-width: 400px;
+}
+.Welcome{
+  font-size: 2em;
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+.nav_link {
+  display: inline-flex;
+  justify-content: space-between;
+  width: 150%;
+  margin-left: 200px;
+}
+.hero{
+  width: 100%;
+}
+.banner-text{
+  width: 20px;
+  height:min-content;
+  display: flex;
+  align-items: center;
+  padding: 10px
+}
+.banner_subtitle{
+  font-size: 1.8em;
+  max-width: 500px;
+}
+.name{
+  color: #c63b4b;
+  width: 25%;
+}
+.body{
+  background-image: url('./images.jpg/Background3.jpeg');
+  background-size: cover;
+  padding: 100px;
+}
+.skills{
+  padding: 20px;
+  background-color: #3f1b1b;
+  max-width: 600px;
+  font-size: 1.2em;
+
+}
+.image{
+  height: 100px;
+  width: 100px;
+}
+.Services{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  
+  max-width: 500px;
+  
+}
+.help{
+  max-width: 300px;
+}
+.web{
+  padding: 60px;
+  background-image: url('./images.jpg/web\ Development.jpeg');
+  border: 1px solid #ddd;
+  margin: 5px 0;
+  max-width: 200px;
+  max-height: 400px;
+}
+.wealth{
+   padding: 60px;
+  background-image: url('./images.jpg/Finance.jpeg');
+  border: 1px solid #ddd;
+  margin: 5px 0;
+  max-width: 200px;
+  max-height: 400px;
+}
+#about{
+  max-width: 800px;
+  font-size: 1.2em;
+
+}
+#projects{
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  background-color: #fdfdfd;
+  max-width: 500px;
+  
+ 
+}
+.ticket{ 
+  padding: 60px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  max-width: 200px;
+  max-height: 400px;
+
+}
+.finance{
+   padding: 60px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  max-width: 200px;
+  max-height: 500px;
+}
+footer{
+  background-color: #326080;
+  color: #fff;
+  text-align: center;
+  margin-top: 20px;
+  margin-left: 300px;
+  max-width: 1000px;
+  max-height: 150px;
+}
